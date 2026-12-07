@@ -1,0 +1,1 @@
+Add the exact publisher line provided by Google AdSense after your account is approved. Do not invent a publisher ID.
